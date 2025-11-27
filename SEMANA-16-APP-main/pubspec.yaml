@@ -1,0 +1,41 @@
+name: cocheras_app
+description: App Flutter + Supabase para gestión de cocheras
+version: 0.1.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Supabase ---
+  supabase_flutter: ^2.6.0
+  
+  # --- Variables de entorno ---
+  flutter_dotenv: ^5.1.0
+
+  # --- Utilidades ---
+  provider: ^6.1.2
+  uuid: ^4.4.0
+  intl: ^0.19.0
+  http: ^1.2.1
+  
+  # --- Firebase ---
+  firebase_core: ^3.1.0
+  firebase_messaging: ^15.0.1
+  
+  # --- UI/Media ---
+  image_picker: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  # 1. IMPORTANTE: La indentación aquí debe ser exacta (2 espacios)
+  assets:
+    - .env
